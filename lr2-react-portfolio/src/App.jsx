@@ -8,8 +8,9 @@ import styles from './App.module.css';
 function App({ availability, updatedAt, projects, catalogError }) {
   return (
     <>
+      <a className="visually-hidden-focusable portfolio-skip" href="#main-content">Skip to content</a>
       <Header />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <Hero />
         <p className={styles.section}>Availability: {availability} <time dateTime={updatedAt}>{updatedAt}</time></p>
         <section id="projects" className={styles.section}>
@@ -24,7 +25,7 @@ function App({ availability, updatedAt, projects, catalogError }) {
               <div className="col" key={project.id}><ProjectCard
                 title={project.title}
                 description={project.description}
-                imageUrl={project.imageUrl}
+                imageUrl={project.imageUrl} imageAlt={project.imageAlt || ("DevOps project illustration for " + project.title)}
                 category={project.category}
                 tags={project.tags}
                  /></div>
@@ -61,6 +62,7 @@ function App({ availability, updatedAt, projects, catalogError }) {
 }
 
 export default App;
+
 
 
 

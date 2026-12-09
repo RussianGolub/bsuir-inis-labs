@@ -69,7 +69,7 @@
 .contactButton {
   padding: 0.5rem 1.125rem;
   border-radius: 9999px;
-  background-color: #3b82f6;
+  background-color: #1d5bc8;
   color: #ffffff;
   font-size: 0.875rem;
   font-weight: 600;
@@ -78,5 +78,6 @@
 }
 
 .contactButton:hover {
-  background-color: #2563eb;
+  background-color: #174caf;
 }
+

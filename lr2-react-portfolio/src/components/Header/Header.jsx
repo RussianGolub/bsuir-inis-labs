@@ -4,7 +4,7 @@ import styles from './Header.module.css';
 const NAV_LINKS = [
   { href: '#home', label: 'Home', active: true },
   { href: '#projects', label: 'Projects', active: false },
-  { href: '#about', label: 'About', active: false },
+  { href: '/about', label: 'About', active: false },
   { href: '#contact', label: 'Contact', active: false },
 ];
 
@@ -13,10 +13,10 @@ function Header() {
     <header className={styles.header}>
       <div className={styles.inner}>
         <a href="#home" className={styles.logo}>
-          <img src={logoImage} alt="" className={styles.logoIcon} />
+          <img src={logoImage.src ?? logoImage} alt="" className={styles.logoIcon} />
           <span className={styles.logoText}>andrei.dev</span>
         </a>
-        <nav className={styles.nav}>
+        <nav aria-label="Main navigation" className={styles.nav}>
           <ul className={styles.navList}>
             {NAV_LINKS.map((link) => (
               <li key={link.href}>
@@ -39,4 +39,5 @@ function Header() {
 }
 
 export default Header;
+
 

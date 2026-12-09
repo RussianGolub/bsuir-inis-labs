@@ -39,7 +39,8 @@ function ContactForm() {
     return nextErrors;
   };
 
-  const handleSubmit = async () => {
+  const handleSubmit = async (event) => {
+    event.preventDefault();
     const nextErrors = validate();
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length === 0 && await submit(form)) {
@@ -49,7 +50,7 @@ function ContactForm() {
   };
 
   return (
-    <div className={styles.card} key={formKey}>
+    <form className={styles.card} key={formKey} onSubmit={handleSubmit} noValidate>
       <div className={styles.row}>
         <InputField
           label="Name"
@@ -76,13 +77,14 @@ function ContactForm() {
         onChange={handleChange('message')}
         error={errors.message}
       />
-      <Button type="button" onClick={handleSubmit} disabled={status === "loading"}>
+      <Button type="submit" disabled={status === "loading"}>
         Send Message
       </Button>
-    </div>
+    </form>
   );
 }
 
 export default ContactForm;
+
 
 

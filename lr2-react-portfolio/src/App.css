@@ -18,3 +18,9 @@ img {
   display: block;
   max-width: 100%;
 }
+
+.portfolio-skip { position: absolute; z-index: 20; padding: .75rem; background: #fff; color: #17213a; }
+:where(a, button, input, textarea):focus-visible { outline: 3px solid #ffc857 !important; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+a { color: #a7c7ff; }
+a:hover { color: #d3e2ff; }

@@ -14,7 +14,7 @@ function Hero() {
       <div className={styles.actions}>
         <a href="#projects" className={styles.primaryLink}>
           View Projects{' '}
-          <img src={arrowIcon} alt="" className={styles.arrow} />
+          <img src={arrowIcon.src ?? arrowIcon} alt="" className={styles.arrow} />
         </a>
         <a href="#contact" className={styles.secondaryLink}>
           Contact Me
@@ -25,3 +25,4 @@ function Hero() {
 }
 
 export default Hero;
+
