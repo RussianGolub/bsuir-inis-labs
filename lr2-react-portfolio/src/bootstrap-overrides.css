@@ -1,0 +1,3 @@
+.portfolio-preview { height: 165px; object-fit: cover; }
+.card .card-text { color: #343a40; }
+.form-label > span:first-child { display: block; margin-bottom: .35rem; }

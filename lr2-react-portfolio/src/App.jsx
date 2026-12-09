@@ -18,17 +18,15 @@ function App() {
           <p className={styles.sectionDescription}>
             A selection of my recent work in DevOps and infrastructure.
           </p>
-          <div className={styles.projectsGrid}>
+          <div className="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
             {projects.map((project) => (
-              <ProjectCard
-                key={project.id}
+              <div className="col" key={project.id}><ProjectCard
                 title={project.title}
                 description={project.description}
                 imageUrl={project.imageUrl}
                 category={project.category}
                 tags={project.tags}
-                link="#"
-              />
+                 /></div>
             ))}
           </div>
         </section>
@@ -62,4 +60,5 @@ function App() {
 }
 
 export default App;
+
 
