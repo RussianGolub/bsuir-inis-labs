@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#10131B"/>
+  <circle cx="560" cy="60" r="120" fill="#3B82F6" opacity="0.06"/>
+  <circle cx="80" cy="320" r="90" fill="#3B82F6" opacity="0.05"/>
+  <g stroke="#2D3345" stroke-width="2">
+    <circle cx="150" cy="180" r="34" fill="#161922"/>
+    <circle cx="320" cy="180" r="34" fill="#161922"/>
+    <circle cx="490" cy="180" r="34" fill="#161922"/>
+  </g>
+  <path d="M184 180h102m0 0-14-14m14 14-14 14" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M354 180h102m0 0-14-14m14 14-14 14" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M140 170l-8 10 8 10M160 170l8 10-8 10" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M310 170l-8 10 8 10M330 170l8 10-8 10" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M480 170l-8 10 8 10M500 170l8 10-8 10" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="272" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="600" fill="#9CA3AF">CI/CD Pipeline</text>
+</svg>
