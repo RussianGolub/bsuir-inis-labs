@@ -3,15 +3,15 @@ import Header from './components/Header/Header';
 import Hero from './components/Hero/Hero';
 import ProjectCard from './components/ProjectCard/ProjectCard';
 import ContactForm from './components/ContactForm/ContactForm';
-import projects from './data/projects';
 import styles from './App.module.css';
 
-function App() {
+function App({ availability, updatedAt, projects }) {
   return (
     <>
       <Header />
       <main>
         <Hero />
+        <p className={styles.section}>Availability: {availability} <time dateTime={updatedAt}>{updatedAt}</time></p>
         <section id="projects" className={styles.section}>
           <span className={styles.sectionLabel}>PROJECTS</span>
           <h2 className={styles.sectionTitle}>Featured Projects</h2>
@@ -52,7 +52,7 @@ function App() {
       </main>
       <footer className={styles.footer}>
         <p className={styles.footerText}>
-          © 2026 andrei.dev — built with React and Vite
+          © 2026 andrei.dev — built with Next.js
         </p>
       </footer>
     </>
@@ -60,5 +60,6 @@ function App() {
 }
 
 export default App;
+
 
 
