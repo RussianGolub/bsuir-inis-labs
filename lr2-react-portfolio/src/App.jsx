@@ -5,7 +5,7 @@ import ProjectCard from './components/ProjectCard/ProjectCard';
 import ContactForm from './components/ContactForm/ContactForm';
 import styles from './App.module.css';
 
-function App({ availability, updatedAt, projects }) {
+function App({ availability, updatedAt, projects, catalogError }) {
   return (
     <>
       <Header />
@@ -18,6 +18,7 @@ function App({ availability, updatedAt, projects }) {
           <p className={styles.sectionDescription}>
             A selection of my recent work in DevOps and infrastructure.
           </p>
+          {catalogError && <p role="status">Live projects are unavailable. Showing the sample catalog.</p>}
           <div className="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
             {projects.map((project) => (
               <div className="col" key={project.id}><ProjectCard
@@ -60,6 +61,7 @@ function App({ availability, updatedAt, projects }) {
 }
 
 export default App;
+
 
 
 

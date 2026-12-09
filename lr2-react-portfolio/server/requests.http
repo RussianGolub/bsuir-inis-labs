@@ -1,0 +1,23 @@
+@api = http://127.0.0.1:4108/api/projects
+
+### Create
+# @name createProject
+POST {{api}}
+Content-Type: application/json
+
+{"title":"Test project","description":"Example entry"}
+
+### List
+GET {{api}}
+
+### Read
+GET {{api}}/{{createProject.response.body.$._id}}
+
+### Update
+PATCH {{api}}/{{createProject.response.body.$._id}}
+Content-Type: application/json
+
+{"description":"Updated example"}
+
+### Delete
+DELETE {{api}}/{{createProject.response.body.$._id}}

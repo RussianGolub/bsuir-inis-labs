@@ -6,3 +6,9 @@
 - `/about` генерируется при сборке.
 
 В тегах `lab-02`, `lab-05` и `lab-06` проект запускается через Vite.
+
+## API и MongoDB
+
+Запустите MongoDB на `127.0.0.1:27017`. В отдельном терминале из корня проекта выполните `cd server`, `npm ci`, `npm run seed` и `npm start`. При необходимости скопируйте `server/.env.example` в `server/.env`. Клиент по умолчанию обращается к `http://127.0.0.1:4108`. Адрес можно изменить через `PORTFOLIO_API_URL`.
+
+REST API поддерживает GET и POST для `/api/projects`, а также GET, PATCH и DELETE для `/api/projects/:id`. Примеры запросов находятся в `server/requests.http`.
