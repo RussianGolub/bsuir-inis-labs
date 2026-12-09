@@ -1,3 +1,4 @@
+import Notification from './components/Notification/Notification';
 import Header from './components/Header/Header';
 import Hero from './components/Hero/Hero';
 import ProjectCard from './components/ProjectCard/ProjectCard';
@@ -48,6 +49,7 @@ function App() {
             you.
           </p>
           <ContactForm />
+          <Notification />
         </section>
       </main>
       <footer className={styles.footer}>
@@ -60,3 +62,4 @@ function App() {
 }
 
 export default App;
+

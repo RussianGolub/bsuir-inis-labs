@@ -1,3 +1,4 @@
+import { useContactStore } from '../../store/useContactStore';
 import { useState } from 'react';
 import InputField from '../InputField/InputField';
 import Button from '../Button/Button';
@@ -14,7 +15,12 @@ function ContactForm() {
   const [errors, setErrors] = useState({});
   const [formKey, setFormKey] = useState(0);
 
+  const status = useContactStore(state => state.status);
+  const submit = useContactStore(state => state.submit);
+  const reset = useContactStore(state => state.reset);
+
   const handleChange = (fieldName) => (value) => {
+    reset();
     setForm((prevForm) => ({ ...prevForm, [fieldName]: value }));
   };
 
@@ -32,24 +38,12 @@ function ContactForm() {
     return nextErrors;
   };
 
-  const handleSubmit = () => {
-    // Значения полей выводятся в консоль по клику (требование ЛР №2)
-    console.log('Значение поля «Name»:', form.name);
-    console.log('Значение поля «Email»:', form.email);
-    console.log('Значение поля «Message»:', form.message);
-
+  const handleSubmit = async () => {
     const nextErrors = validate();
     setErrors(nextErrors);
-
-    if (Object.keys(nextErrors).length === 0) {
-      console.log('Демонстрация: значения полей выведены в консоль ' +
-        '(реальная отправка на сервер в лабораторной работе не реализуется)');
-      // Сброс формы: повторное монтирование полей очищает их внутреннее состояние
+    if (Object.keys(nextErrors).length === 0 && await submit(form)) {
       setForm(INITIAL_FORM);
-      setErrors({});
-      setFormKey((prevKey) => prevKey + 1);
-    } else {
-      console.log('Форма заполнена с ошибками:', nextErrors);
+      setFormKey(prev => prev + 1);
     }
   };
 
@@ -81,7 +75,7 @@ function ContactForm() {
         onChange={handleChange('message')}
         error={errors.message}
       />
-      <Button type="button" onClick={handleSubmit}>
+      <Button type="button" onClick={handleSubmit} disabled={status === "loading"}>
         Send Message
       </Button>
     </div>
@@ -89,3 +83,4 @@ function ContactForm() {
 }
 
 export default ContactForm;
+
