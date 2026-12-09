@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#10131B"/>
+  <circle cx="70" cy="70" r="120" fill="#3B82F6" opacity="0.06"/>
+  <g stroke="#2D3345" stroke-width="2">
+    <rect x="140" y="90" width="130" height="66" rx="8" fill="#161922"/>
+    <rect x="370" y="90" width="130" height="66" rx="8" fill="#161922"/>
+    <rect x="140" y="210" width="130" height="66" rx="8" fill="#161922"/>
+    <rect x="370" y="210" width="130" height="66" rx="8" fill="#161922"/>
+  </g>
+  <path d="M270 123h100m0 0-12-12m12 12-12 12" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M205 156v54m0 0-12-12m12 12 12-12" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M335 210h35m0 0-12-12m12 12-12 12" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M270 243h100m0 0-12-12m12 12-12 12" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="326" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="600" fill="#9CA3AF">Infrastructure as Code</text>
+</svg>
