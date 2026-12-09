@@ -1,3 +1,4 @@
+import { validateEmail } from '../../data/validateEmail';
 import { useContactStore } from '../../store/useContactStore';
 import { useState } from 'react';
 import InputField from '../InputField/InputField';
@@ -29,7 +30,7 @@ function ContactForm() {
     if (!form.name.trim()) {
       nextErrors.name = 'Пожалуйста, укажите имя';
     }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) {
+    if (!validateEmail(form.email)) {
       nextErrors.email = 'Укажите корректный email';
     }
     if (form.message.trim().length < 10) {
@@ -83,4 +84,5 @@ function ContactForm() {
 }
 
 export default ContactForm;
+
 

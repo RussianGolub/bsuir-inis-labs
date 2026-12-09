@@ -4,3 +4,6 @@ dist/
 *.log
 
 .next/
+
+test-results/
+playwright-report/
