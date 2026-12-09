@@ -1,0 +1,14 @@
+<article class="card">
+  <div class="preview">
+    <img class="preview-image" [src]="project.imageUrl" [alt]="project.title" />
+  </div>
+  <div class="body">
+    <span class="category">{{ project.category }}</span>
+    <h3 class="title">{{ project.title }}</h3>
+    <p class="description">{{ project.description }}</p>
+    <ul class="tag-list">
+      <li class="tag" *ngFor="let tag of project.tags">{{ tag }}</li>
+    </ul>
+    <a class="link" href="#">View project <span aria-hidden="true">→</span></a>
+  </div>
+</article>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#10131B"/>
+  <circle cx="600" cy="40" r="120" fill="#3B82F6" opacity="0.06"/>
+  <g>
+    <ellipse cx="320" cy="150" rx="90" ry="34" stroke="#3B82F6" stroke-width="2.5" fill="#161922"/>
+    <path d="M230 150v60c0 18.8 40.3 34 90 34s90-15.2 90-34v-60" stroke="#3B82F6" stroke-width="2.5" fill="none"/>
+    <path d="M410 150v60c0 18.8 40.3 34 90 34" stroke="#3B82F6" stroke-width="2.5" fill="none" opacity="0.45"/>
+    <path d="M230 210v60c0 18.8 40.3 34 90 34s90-15.2 90-34v-60" stroke="#3B82F6" stroke-width="2.5" fill="none" opacity="0.45"/>
+  </g>
+  <g stroke="#60A5FA" stroke-width="2" stroke-linecap="round">
+    <path d="M120 96l16 16m0-16-16 16"/>
+    <path d="M150 96l16 16m0-16-16 16" opacity="0.6"/>
+    <path d="M480 280l16 16m0-16-16 16" opacity="0.6"/>
+  </g>
+  <text x="320" y="330" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="600" fill="#9CA3AF">Database Backup Automation</text>
+</svg>

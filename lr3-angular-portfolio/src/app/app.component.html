@@ -1,0 +1,52 @@
+<app-header></app-header>
+<main>
+  <section id="home" class="hero">
+    <span class="badge">👋 Welcome to my portfolio</span>
+    <h1 class="title">
+      Hi, I'm <span class="accent">Andrei</span>
+    </h1>
+    <p class="subtitle">
+      DevOps Engineer focused on Linux, infrastructure and automation.
+    </p>
+    <div class="actions">
+      <a href="#projects" class="primary-link">View Projects →</a>
+      <a href="#contact" class="secondary-link">Contact Me</a>
+    </div>
+  </section>
+  <app-project-list></app-project-list>
+  <section id="about" class="contact">
+    <span class="section-label">ABOUT</span>
+    <h2 class="section-title">About Me</h2>
+    <p class="section-description">
+      I'm a database administrator moving into DevOps: Linux, infrastructure,
+      automation, Kubernetes and CI/CD. I build reliable pipelines and keep
+      production systems healthy.
+    </p>
+  </section>
+  <section id="contact" class="contact">
+    <span class="section-label">CONTACT</span>
+    <h2 class="section-title">Let's Work Together</h2>
+    <p class="section-description">
+      Have a project in mind? Send me a message and I'll get back to you.
+    </p>
+    <div class="contact-card">
+      <div class="contact-row">
+        <div class="contact-field">
+          <label class="field-label" for="contact-name">Name</label>
+          <input id="contact-name" class="field-value" type="text" placeholder="Your name" />
+        </div>
+        <div class="contact-field">
+          <label class="field-label" for="contact-email">Email</label>
+          <input id="contact-email" class="field-value" type="email" placeholder="your&#64;email.com" />
+        </div>
+      </div>
+      <div class="contact-field">
+        <label class="field-label" for="contact-message">Message</label>
+        <textarea id="contact-message" class="field-value" rows="5" placeholder="Tell me about your project..."></textarea>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <p class="footer-text">© 2026 andrei.dev — built with Angular</p>
+</footer>

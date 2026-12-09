@@ -1,0 +1,22 @@
+<header class="header">
+  <div class="inner">
+    <a href="#home" class="logo">
+      <img src="assets/logo.svg" alt="" class="logo-icon" />
+      <span class="logo-text">andrei.dev</span>
+    </a>
+    <nav>
+      <ul class="nav-list">
+        <li *ngFor="let link of navLinks">
+          <a
+            [href]="link.href"
+            [class.nav-link-active]="link.active"
+            [class.nav-link]="!link.active"
+          >
+            {{ link.label }}
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <a href="#contact" class="contact-button">Contact me</a>
+  </div>
+</header>
